@@ -6,8 +6,8 @@ function App() {
   return (
     <div>
       <Routes>
-        <Route path="/" element={<Login />} />
-        <Route path="/register" element={<Register />} />
+        <Route path="/helpdesk-webII" element={<Login />} />
+        <Route path="/helpdesk-webII/register" element={<Register />} />
       </Routes>
     </div>
   )
