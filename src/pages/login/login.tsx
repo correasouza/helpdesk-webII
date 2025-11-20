@@ -38,7 +38,7 @@ const Login = () => {
                 <h1 className='font-semibold text-xl'>Ainda não tem uma conta?</h1>
                 <p className='text-[#535964] font-light text-sm'>Cadastre agora mesmo</p>
               </div>
-              <Link to="/register">
+              <Link to="/helpdesk-webII/register">
                 <button className='bg-[#E3E5E8] text-[#1E2024] rounded-sm w-full h-10 font-semibold'>Criar conta</button>
               </Link>
             </div>
